@@ -1,0 +1,32 @@
+rows=30030 net=64 sen=7 temporal=213 classes=['benign', 'bruteforce', 'ddos', 'dos', 'malware', 'mitm', 'recon', 'web']
+
+=== fold 0 train=19625 val=3764 test=6641 test classes=[3420, 59, 638, 656, 331, 296, 1201, 40]
+
+Early stopping occurred at epoch 92 with best_epoch = 62 and best_val_0_accuracy = 0.9543
+RW2-TabNet (SHAP top-40 + SMOTE)             acc=0.8842 mF1=0.6486 MCC=0.8277 FPR=0.0237 FNR=0.0764 t=298s 52.0us 5163KB
+RW3-CKAN-AFG                                 acc=0.9075 mF1=0.7214 MCC=0.8632 FPR=0.0173 FNR=0.0627 t=452s 161.6us 563KB
+
+=== fold 1 train=19676 val=3840 test=6514 test classes=[3344, 59, 649, 656, 267, 296, 1201, 42]
+
+Early stopping occurred at epoch 88 with best_epoch = 58 and best_val_0_accuracy = 0.95573
+RW2-TabNet (SHAP top-40 + SMOTE)             acc=0.9168 mF1=0.7540 MCC=0.8763 FPR=0.0129 FNR=0.0558 t=265s 44.5us 5163KB
+RW3-CKAN-AFG                                 acc=0.9340 mF1=0.8136 MCC=0.9023 FPR=0.0147 FNR=0.0334 t=454s 141.3us 563KB
+
+=== fold 2 train=20548 val=3766 test=5716 test classes=[2356, 82, 649, 656, 293, 287, 1195, 198]
+
+Early stopping occurred at epoch 115 with best_epoch = 85 and best_val_0_accuracy = 0.95353
+RW2-TabNet (SHAP top-40 + SMOTE)             acc=0.9183 mF1=0.7694 MCC=0.8913 FPR=0.0119 FNR=0.0185 t=371s 52.2us 5163KB
+RW3-CKAN-AFG                                 acc=0.9326 mF1=0.7931 MCC=0.9105 FPR=0.0055 FNR=0.0167 t=487s 152.5us 563KB
+
+=== fold 3 train=20747 val=3755 test=5528 test classes=[2280, 82, 649, 656, 285, 296, 1205, 75]
+
+Early stopping occurred at epoch 102 with best_epoch = 72 and best_val_0_accuracy = 0.93901
+RW2-TabNet (SHAP top-40 + SMOTE)             acc=0.9119 mF1=0.7646 MCC=0.8817 FPR=0.0092 FNR=0.0520 t=335s 52.3us 5163KB
+RW3-CKAN-AFG                                 acc=0.9264 mF1=0.8282 MCC=0.9020 FPR=0.0096 FNR=0.0490 t=501s 153.0us 563KB
+
+=== fold 4 train=20647 val=3752 test=5631 test classes=[2280, 82, 649, 656, 268, 296, 1203, 197]
+
+Early stopping occurred at epoch 87 with best_epoch = 57 and best_val_0_accuracy = 0.95576
+RW2-TabNet (SHAP top-40 + SMOTE)             acc=0.9197 mF1=0.8431 MCC=0.8939 FPR=0.0105 FNR=0.0436 t=292s 44.7us 5163KB
+RW3-CKAN-AFG                                 acc=0.9021 mF1=0.8308 MCC=0.8704 FPR=0.0285 FNR=0.0713 t=261s 150.0us 563KB
+DONE

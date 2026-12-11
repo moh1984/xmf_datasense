@@ -1,0 +1,105 @@
+rows=30030 classes=['benign', 'bruteforce', 'ddos', 'dos', 'malware', 'mitm', 'recon', 'web'] segments=1383 features=284
+skip r0f0
+skip r0f1
+skip r0f2
+skip r0f3
+skip r0f4
+skip r1f0
+skip r1f1
+
+=== r1f2 train=24086 (purged 228) test=5716
+inner scores {'reg/AB': 0.8693, 'reg/B': 0.8603, 'default/AB': 0.868, 'default/B': 0.8603} -> reg/AB
+XMF (nested selection)             mF1=0.7976 MCC=0.9323 FPR=0.0047 FNR=0.0235 t=24s
+XMF (fixed config)                 mF1=0.7976 MCC=0.9323 FPR=0.0047 FNR=0.0235 t=24s
+XMF network only                   mF1=0.8262 MCC=0.9473 FPR=0.0042 FNR=0.0080 t=22s
+XMF without temporal expert        mF1=0.7954 MCC=0.9236 FPR=0.0144 FNR=0.0312 t=5s
+Early-fusion LightGBM (default)    mF1=0.7358 MCC=0.9022 FPR=0.0110 FNR=0.0232 t=6s
+XGBoost                            mF1=0.7188 MCC=0.8980 FPR=0.0085 FNR=0.0646 t=7s
+XGBoost + temporal context         mF1=0.7094 MCC=0.9013 FPR=0.0093 FNR=0.0458 t=24s
+RF                                 mF1=0.8113 MCC=0.9255 FPR=0.0115 FNR=0.0238 t=3s
+DT                                 mF1=0.6788 MCC=0.8747 FPR=0.0369 FNR=0.0250 t=0s
+
+=== r1f3 train=24198 (purged 304) test=5528
+inner scores {'reg/AB': 0.8356, 'reg/B': 0.8357, 'default/AB': 0.8378, 'default/B': 0.8328} -> default/AB
+XMF (nested selection)             mF1=0.8089 MCC=0.9411 FPR=0.0004 FNR=0.0296 t=25s
+XMF (fixed config)                 mF1=0.8150 MCC=0.9409 FPR=0.0035 FNR=0.0274 t=24s
+XMF network only                   mF1=0.8187 MCC=0.9392 FPR=0.0035 FNR=0.0277 t=22s
+XMF without temporal expert        mF1=0.8016 MCC=0.9246 FPR=0.0127 FNR=0.0326 t=5s
+Early-fusion LightGBM (default)    mF1=0.7954 MCC=0.9243 FPR=0.0079 FNR=0.0382 t=6s
+XGBoost                            mF1=0.8058 MCC=0.9240 FPR=0.0053 FNR=0.0394 t=9s
+XGBoost + temporal context         mF1=0.8096 MCC=0.9399 FPR=0.0009 FNR=0.0271 t=25s
+RF                                 mF1=0.8104 MCC=0.9216 FPR=0.0079 FNR=0.0431 t=3s
+DT                                 mF1=0.8250 MCC=0.9092 FPR=0.0276 FNR=0.0391 t=0s
+
+=== r1f4 train=24095 (purged 304) test=5631
+inner scores {'reg/AB': 0.8391, 'reg/B': 0.8187, 'default/AB': 0.8176, 'default/B': 0.7979} -> reg/AB
+XMF (nested selection)             mF1=0.8914 MCC=0.9501 FPR=0.0039 FNR=0.0101 t=25s
+XMF (fixed config)                 mF1=0.8914 MCC=0.9501 FPR=0.0039 FNR=0.0101 t=25s
+XMF network only                   mF1=0.8903 MCC=0.9506 FPR=0.0039 FNR=0.0098 t=24s
+XMF without temporal expert        mF1=0.8794 MCC=0.9386 FPR=0.0110 FNR=0.0173 t=5s
+Early-fusion LightGBM (default)    mF1=0.8304 MCC=0.9275 FPR=0.0101 FNR=0.0206 t=6s
+XGBoost                            mF1=0.8736 MCC=0.9338 FPR=0.0053 FNR=0.0227 t=8s
+XGBoost + temporal context         mF1=0.9092 MCC=0.9477 FPR=0.0009 FNR=0.0095 t=28s
+RF                                 mF1=0.8714 MCC=0.9164 FPR=0.0096 FNR=0.0325 t=3s
+DT                                 mF1=0.7899 MCC=0.8919 FPR=0.0303 FNR=0.0310 t=0s
+
+=== r2f0 train=23085 (purged 304) test=6641
+inner scores {'reg/AB': 0.8091, 'reg/B': 0.8032, 'default/AB': 0.8166, 'default/B': 0.8161} -> default/AB
+XMF (nested selection)             mF1=0.9099 MCC=0.9571 FPR=0.0020 FNR=0.0155 t=22s
+XMF (fixed config)                 mF1=0.9063 MCC=0.9503 FPR=0.0041 FNR=0.0205 t=24s
+XMF network only                   mF1=0.9084 MCC=0.9495 FPR=0.0038 FNR=0.0186 t=22s
+XMF without temporal expert        mF1=0.9021 MCC=0.9462 FPR=0.0143 FNR=0.0202 t=5s
+Early-fusion LightGBM (default)    mF1=0.8928 MCC=0.9435 FPR=0.0079 FNR=0.0217 t=5s
+XGBoost                            mF1=0.9023 MCC=0.9498 FPR=0.0079 FNR=0.0230 t=8s
+XGBoost + temporal context         mF1=0.8851 MCC=0.9357 FPR=0.0038 FNR=0.0267 t=27s
+RF                                 mF1=0.8106 MCC=0.9087 FPR=0.0079 FNR=0.0537 t=3s
+DT                                 mF1=0.7121 MCC=0.8753 FPR=0.0275 FNR=0.0456 t=0s
+
+=== r2f1 train=23288 (purged 228) test=6514
+inner scores {'reg/AB': 0.8461, 'reg/B': 0.8308, 'default/AB': 0.8391, 'default/B': 0.8146} -> reg/AB
+XMF (nested selection)             mF1=0.9337 MCC=0.9647 FPR=0.0018 FNR=0.0095 t=25s
+XMF (fixed config)                 mF1=0.9337 MCC=0.9647 FPR=0.0018 FNR=0.0095 t=25s
+XMF network only                   mF1=0.9360 MCC=0.9660 FPR=0.0018 FNR=0.0098 t=23s
+XMF without temporal expert        mF1=0.9201 MCC=0.9477 FPR=0.0108 FNR=0.0215 t=5s
+Early-fusion LightGBM (default)    mF1=0.9297 MCC=0.9511 FPR=0.0072 FNR=0.0227 t=6s
+XGBoost                            mF1=0.9299 MCC=0.9510 FPR=0.0048 FNR=0.0246 t=8s
+XGBoost + temporal context         mF1=0.9118 MCC=0.9649 FPR=0.0003 FNR=0.0098 t=28s
+RF                                 mF1=0.9045 MCC=0.9381 FPR=0.0084 FNR=0.0315 t=3s
+DT                                 mF1=0.8752 MCC=0.9019 FPR=0.0254 FNR=0.0331 t=0s
+
+=== r2f2 train=24086 (purged 228) test=5716
+inner scores {'reg/AB': 0.8832, 'reg/B': 0.8719, 'default/AB': 0.8726, 'default/B': 0.8607} -> reg/AB
+XMF (nested selection)             mF1=0.8256 MCC=0.9492 FPR=0.0047 FNR=0.0104 t=25s
+XMF (fixed config)                 mF1=0.8256 MCC=0.9492 FPR=0.0047 FNR=0.0104 t=25s
+XMF network only                   mF1=0.8254 MCC=0.9492 FPR=0.0051 FNR=0.0104 t=24s
+XMF without temporal expert        mF1=0.8211 MCC=0.9392 FPR=0.0144 FNR=0.0143 t=6s
+Early-fusion LightGBM (default)    mF1=0.7721 MCC=0.9169 FPR=0.0115 FNR=0.0223 t=6s
+XGBoost                            mF1=0.7421 MCC=0.9076 FPR=0.0076 FNR=0.0568 t=8s
+XGBoost + temporal context         mF1=0.7272 MCC=0.9091 FPR=0.0072 FNR=0.0363 t=27s
+RF                                 mF1=0.8222 MCC=0.9372 FPR=0.0085 FNR=0.0289 t=3s
+DT                                 mF1=0.6590 MCC=0.8700 FPR=0.0323 FNR=0.0205 t=0s
+
+=== r2f3 train=24198 (purged 304) test=5528
+inner scores {'reg/AB': 0.8688, 'reg/B': 0.8585, 'default/AB': 0.8667, 'default/B': 0.8557} -> reg/AB
+XMF (nested selection)             mF1=0.8679 MCC=0.9496 FPR=0.0004 FNR=0.0277 t=25s
+XMF (fixed config)                 mF1=0.8679 MCC=0.9496 FPR=0.0004 FNR=0.0277 t=26s
+XMF network only                   mF1=0.8680 MCC=0.9499 FPR=0.0004 FNR=0.0274 t=24s
+XMF without temporal expert        mF1=0.8561 MCC=0.9367 FPR=0.0061 FNR=0.0329 t=5s
+Early-fusion LightGBM (default)    mF1=0.8470 MCC=0.9308 FPR=0.0018 FNR=0.0425 t=6s
+XGBoost                            mF1=0.8296 MCC=0.9255 FPR=0.0013 FNR=0.0400 t=8s
+XGBoost + temporal context         mF1=0.8016 MCC=0.9365 FPR=0.0004 FNR=0.0320 t=26s
+RF                                 mF1=0.8493 MCC=0.9194 FPR=0.0026 FNR=0.0471 t=3s
+DT                                 mF1=0.7327 MCC=0.8936 FPR=0.0136 FNR=0.0443 t=0s
+
+=== r2f4 train=24247 (purged 152) test=5631
+inner scores {'reg/AB': 0.8357, 'reg/B': 0.8082, 'default/AB': 0.8115, 'default/B': 0.7886} -> reg/AB
+XMF (nested selection)             mF1=0.8784 MCC=0.9448 FPR=0.0035 FNR=0.0090 t=25s
+XMF (fixed config)                 mF1=0.8784 MCC=0.9448 FPR=0.0035 FNR=0.0090 t=26s
+XMF network only                   mF1=0.8778 MCC=0.9434 FPR=0.0044 FNR=0.0090 t=24s
+XMF without temporal expert        mF1=0.8690 MCC=0.9305 FPR=0.0140 FNR=0.0173 t=5s
+Early-fusion LightGBM (default)    mF1=0.8605 MCC=0.9270 FPR=0.0092 FNR=0.0218 t=6s
+XGBoost                            mF1=0.8660 MCC=0.9237 FPR=0.0079 FNR=0.0218 t=8s
+XGBoost + temporal context         mF1=0.8999 MCC=0.9475 FPR=0.0035 FNR=0.0093 t=29s
+RF                                 mF1=0.8650 MCC=0.9158 FPR=0.0123 FNR=0.0304 t=3s
+DT                                 mF1=0.7114 MCC=0.8521 FPR=0.0298 FNR=0.0310 t=0s
+DONE

@@ -1,0 +1,167 @@
+rows=30030 segments=1383 5s-streams=1344 10s-streams=39 benign streams=38
+r0f0 XMF fixed [base]                 mF1=0.8036 MCC=0.9343 FPR=0.0038 FNR=0.0202
+r0f0 Expert B only [base]             mF1=0.7916 MCC=0.9289 FPR=0.0044 FNR=0.0208
+r0f0 XGBoost + temporal [base]        mF1=0.8001 MCC=0.9269 FPR=0.0018 FNR=0.0273
+r0f0 XMF fixed [nan]                  mF1=0.8025 MCC=0.9345 FPR=0.0038 FNR=0.0189
+r0f0 XMF fixed [stride]               mF1=0.7994 MCC=0.9299 FPR=0.0029 FNR=0.0286
+r0f0 Expert B only [stride]           mF1=0.7746 MCC=0.9069 FPR=0.0029 FNR=0.0413
+r0f0 XGBoost + temporal [stride]      mF1=0.7831 MCC=0.9050 FPR=0.0012 FNR=0.0506
+r0f0 XMF fixed [stride_nan]           mF1=0.7988 MCC=0.9297 FPR=0.0026 FNR=0.0279
+r0f0 Expert A only                    mF1=0.8089 MCC=0.9290 FPR=0.0129 FNR=0.0233
+r0f0 XGBoost                          mF1=0.8231 MCC=0.9311 FPR=0.0073 FNR=0.0279
+r0f0 done in 265 s
+r0f1 XMF fixed [base]                 mF1=0.8439 MCC=0.9592 FPR=0.0021 FNR=0.0085
+r0f1 Expert B only [base]             mF1=0.8445 MCC=0.9598 FPR=0.0009 FNR=0.0069
+r0f1 XGBoost + temporal [base]        mF1=0.8929 MCC=0.9566 FPR=0.0000 FNR=0.0085
+r0f1 XMF fixed [nan]                  mF1=0.8487 MCC=0.9601 FPR=0.0018 FNR=0.0085
+r0f1 XMF fixed [stride]               mF1=0.8704 MCC=0.9600 FPR=0.0015 FNR=0.0091
+r0f1 Expert B only [stride]           mF1=0.9336 MCC=0.9638 FPR=0.0018 FNR=0.0076
+r0f1 XGBoost + temporal [stride]      mF1=0.9445 MCC=0.9608 FPR=0.0006 FNR=0.0079
+r0f1 XMF fixed [stride_nan]           mF1=0.8868 MCC=0.9612 FPR=0.0015 FNR=0.0095
+r0f1 Expert A only                    mF1=0.8297 MCC=0.9424 FPR=0.0099 FNR=0.0205
+r0f1 XGBoost                          mF1=0.8408 MCC=0.9368 FPR=0.0063 FNR=0.0233
+r0f1 done in 268 s
+r0f2 XMF fixed [base]                 mF1=0.9031 MCC=0.9601 FPR=0.0068 FNR=0.0057
+r0f2 Expert B only [base]             mF1=0.8906 MCC=0.9520 FPR=0.0115 FNR=0.0095
+r0f2 XGBoost + temporal [base]        mF1=0.7949 MCC=0.9199 FPR=0.0089 FNR=0.0440
+r0f2 XMF fixed [nan]                  mF1=0.9035 MCC=0.9596 FPR=0.0076 FNR=0.0057
+r0f2 XMF fixed [stride]               mF1=0.9090 MCC=0.9617 FPR=0.0055 FNR=0.0065
+r0f2 Expert B only [stride]           mF1=0.8819 MCC=0.9450 FPR=0.0110 FNR=0.0155
+r0f2 XGBoost + temporal [stride]      mF1=0.8028 MCC=0.9221 FPR=0.0093 FNR=0.0464
+r0f2 XMF fixed [stride_nan]           mF1=0.9049 MCC=0.9580 FPR=0.0072 FNR=0.0110
+r0f2 Expert A only                    mF1=0.8903 MCC=0.9504 FPR=0.0153 FNR=0.0068
+r0f2 XGBoost                          mF1=0.8489 MCC=0.9305 FPR=0.0085 FNR=0.0277
+r0f2 done in 286 s
+r0f3 XMF fixed [base]                 mF1=0.8650 MCC=0.9522 FPR=0.0018 FNR=0.0274
+r0f3 Expert B only [base]             mF1=0.8496 MCC=0.9505 FPR=0.0018 FNR=0.0265
+r0f3 XGBoost + temporal [base]        mF1=0.8138 MCC=0.9423 FPR=0.0009 FNR=0.0296
+r0f3 XMF fixed [nan]                  mF1=0.8657 MCC=0.9526 FPR=0.0018 FNR=0.0274
+r0f3 XMF fixed [stride]               mF1=0.8669 MCC=0.9514 FPR=0.0018 FNR=0.0308
+r0f3 Expert B only [stride]           mF1=0.8330 MCC=0.9463 FPR=0.0013 FNR=0.0292
+r0f3 XGBoost + temporal [stride]      mF1=0.7858 MCC=0.9396 FPR=0.0009 FNR=0.0302
+r0f3 XMF fixed [stride_nan]           mF1=0.8648 MCC=0.9512 FPR=0.0013 FNR=0.0311
+r0f3 Expert A only                    mF1=0.8425 MCC=0.9371 FPR=0.0075 FNR=0.0354
+r0f3 XGBoost                          mF1=0.8412 MCC=0.9387 FPR=0.0039 FNR=0.0397
+r0f3 done in 267 s
+r0f4 XMF fixed [base]                 mF1=0.9342 MCC=0.9620 FPR=0.0031 FNR=0.0113
+r0f4 Expert B only [base]             mF1=0.9153 MCC=0.9578 FPR=0.0039 FNR=0.0087
+r0f4 XGBoost + temporal [base]        mF1=0.9263 MCC=0.9606 FPR=0.0013 FNR=0.0098
+r0f4 XMF fixed [nan]                  mF1=0.9342 MCC=0.9623 FPR=0.0026 FNR=0.0113
+r0f4 XMF fixed [stride]               mF1=0.9367 MCC=0.9648 FPR=0.0009 FNR=0.0098
+r0f4 Expert B only [stride]           mF1=0.9084 MCC=0.9625 FPR=0.0018 FNR=0.0060
+r0f4 XGBoost + temporal [stride]      mF1=0.9087 MCC=0.9621 FPR=0.0018 FNR=0.0069
+r0f4 XMF fixed [stride_nan]           mF1=0.9362 MCC=0.9651 FPR=0.0009 FNR=0.0093
+r0f4 Expert A only                    mF1=0.9280 MCC=0.9486 FPR=0.0118 FNR=0.0194
+r0f4 XGBoost                          mF1=0.9322 MCC=0.9519 FPR=0.0044 FNR=0.0230
+r0f4 done in 273 s
+r1f0 XMF fixed [base]                 mF1=0.9113 MCC=0.9497 FPR=0.0023 FNR=0.0186
+r1f0 Expert B only [base]             mF1=0.8959 MCC=0.9420 FPR=0.0026 FNR=0.0214
+r1f0 XGBoost + temporal [base]        mF1=0.9027 MCC=0.9471 FPR=0.0015 FNR=0.0227
+r1f0 XMF fixed [nan]                  mF1=0.9116 MCC=0.9499 FPR=0.0023 FNR=0.0192
+r1f0 XMF fixed [stride]               mF1=0.9085 MCC=0.9427 FPR=0.0015 FNR=0.0273
+r1f0 Expert B only [stride]           mF1=0.8596 MCC=0.9164 FPR=0.0026 FNR=0.0388
+r1f0 XGBoost + temporal [stride]      mF1=0.8443 MCC=0.9160 FPR=0.0012 FNR=0.0388
+r1f0 XMF fixed [stride_nan]           mF1=0.9085 MCC=0.9430 FPR=0.0015 FNR=0.0270
+r1f0 Expert A only                    mF1=0.9014 MCC=0.9435 FPR=0.0120 FNR=0.0233
+r1f0 XGBoost                          mF1=0.9206 MCC=0.9505 FPR=0.0056 FNR=0.0242
+r1f0 done in 267 s
+r1f1 XMF fixed [base]                 mF1=0.9664 MCC=0.9710 FPR=0.0030 FNR=0.0104
+r1f1 Expert B only [base]             mF1=0.9637 MCC=0.9722 FPR=0.0018 FNR=0.0076
+r1f1 XGBoost + temporal [base]        mF1=0.9683 MCC=0.9706 FPR=0.0009 FNR=0.0098
+r1f1 XMF fixed [nan]                  mF1=0.9662 MCC=0.9710 FPR=0.0030 FNR=0.0104
+r1f1 XMF fixed [stride]               mF1=0.9694 MCC=0.9719 FPR=0.0021 FNR=0.0104
+r1f1 Expert B only [stride]           mF1=0.9594 MCC=0.9706 FPR=0.0024 FNR=0.0088
+r1f1 XGBoost + temporal [stride]      mF1=0.9622 MCC=0.9690 FPR=0.0018 FNR=0.0120
+r1f1 XMF fixed [stride_nan]           mF1=0.9694 MCC=0.9722 FPR=0.0024 FNR=0.0104
+r1f1 Expert A only                    mF1=0.9466 MCC=0.9538 FPR=0.0093 FNR=0.0221
+r1f1 XGBoost                          mF1=0.9606 MCC=0.9558 FPR=0.0069 FNR=0.0259
+r1f1 done in 269 s
+r1f2 XMF fixed [base]                 mF1=0.7976 MCC=0.9323 FPR=0.0047 FNR=0.0235
+r1f2 Expert B only [base]             mF1=0.7674 MCC=0.9185 FPR=0.0123 FNR=0.0226
+r1f2 XGBoost + temporal [base]        mF1=0.7094 MCC=0.9013 FPR=0.0093 FNR=0.0458
+r1f2 XMF fixed [nan]                  mF1=0.8144 MCC=0.9400 FPR=0.0051 FNR=0.0167
+r1f2 XMF fixed [stride]               mF1=0.7863 MCC=0.9271 FPR=0.0055 FNR=0.0318
+r1f2 Expert B only [stride]           mF1=0.7336 MCC=0.9098 FPR=0.0110 FNR=0.0357
+r1f2 XGBoost + temporal [stride]      mF1=0.7039 MCC=0.8989 FPR=0.0089 FNR=0.0673
+r1f2 XMF fixed [stride_nan]           mF1=0.7707 MCC=0.9203 FPR=0.0068 FNR=0.0405
+r1f2 Expert A only                    mF1=0.7954 MCC=0.9236 FPR=0.0144 FNR=0.0312
+r1f2 XGBoost                          mF1=0.7188 MCC=0.8980 FPR=0.0085 FNR=0.0646
+r1f2 done in 289 s
+r1f3 XMF fixed [base]                 mF1=0.8150 MCC=0.9409 FPR=0.0035 FNR=0.0274
+r1f3 Expert B only [base]             mF1=0.8140 MCC=0.9424 FPR=0.0031 FNR=0.0252
+r1f3 XGBoost + temporal [base]        mF1=0.8096 MCC=0.9399 FPR=0.0009 FNR=0.0271
+r1f3 XMF fixed [nan]                  mF1=0.8178 MCC=0.9409 FPR=0.0035 FNR=0.0271
+r1f3 XMF fixed [stride]               mF1=0.8221 MCC=0.9421 FPR=0.0031 FNR=0.0283
+r1f3 Expert B only [stride]           mF1=0.8050 MCC=0.9424 FPR=0.0026 FNR=0.0277
+r1f3 XGBoost + temporal [stride]      mF1=0.8128 MCC=0.9423 FPR=0.0026 FNR=0.0262
+r1f3 XMF fixed [stride_nan]           mF1=0.8225 MCC=0.9426 FPR=0.0026 FNR=0.0280
+r1f3 Expert A only                    mF1=0.8016 MCC=0.9246 FPR=0.0127 FNR=0.0326
+r1f3 XGBoost                          mF1=0.8058 MCC=0.9240 FPR=0.0053 FNR=0.0394
+r1f3 done in 259 s
+r1f4 XMF fixed [base]                 mF1=0.8914 MCC=0.9501 FPR=0.0039 FNR=0.0101
+r1f4 Expert B only [base]             mF1=0.9026 MCC=0.9525 FPR=0.0026 FNR=0.0075
+r1f4 XGBoost + temporal [base]        mF1=0.9092 MCC=0.9477 FPR=0.0009 FNR=0.0095
+r1f4 XMF fixed [nan]                  mF1=0.8919 MCC=0.9508 FPR=0.0044 FNR=0.0101
+r1f4 XMF fixed [stride]               mF1=0.9310 MCC=0.9585 FPR=0.0031 FNR=0.0087
+r1f4 Expert B only [stride]           mF1=0.9583 MCC=0.9672 FPR=0.0022 FNR=0.0051
+r1f4 XGBoost + temporal [stride]      mF1=0.9580 MCC=0.9622 FPR=0.0000 FNR=0.0057
+r1f4 XMF fixed [stride_nan]           mF1=0.9266 MCC=0.9573 FPR=0.0026 FNR=0.0090
+r1f4 Expert A only                    mF1=0.8794 MCC=0.9386 FPR=0.0110 FNR=0.0173
+r1f4 XGBoost                          mF1=0.8736 MCC=0.9338 FPR=0.0053 FNR=0.0227
+r1f4 done in 275 s
+r2f0 XMF fixed [base]                 mF1=0.9063 MCC=0.9503 FPR=0.0041 FNR=0.0205
+r2f0 Expert B only [base]             mF1=0.9004 MCC=0.9454 FPR=0.0041 FNR=0.0208
+r2f0 XGBoost + temporal [base]        mF1=0.8851 MCC=0.9357 FPR=0.0038 FNR=0.0267
+r2f0 XMF fixed [nan]                  mF1=0.9042 MCC=0.9504 FPR=0.0038 FNR=0.0196
+r2f0 XMF fixed [stride]               mF1=0.9135 MCC=0.9458 FPR=0.0023 FNR=0.0279
+r2f0 Expert B only [stride]           mF1=0.8939 MCC=0.9209 FPR=0.0029 FNR=0.0385
+r2f0 XGBoost + temporal [stride]      mF1=0.8908 MCC=0.9191 FPR=0.0020 FNR=0.0425
+r2f0 XMF fixed [stride_nan]           mF1=0.9132 MCC=0.9456 FPR=0.0023 FNR=0.0279
+r2f0 Expert A only                    mF1=0.9021 MCC=0.9462 FPR=0.0143 FNR=0.0202
+r2f0 XGBoost                          mF1=0.9023 MCC=0.9498 FPR=0.0079 FNR=0.0230
+r2f0 done in 279 s
+r2f1 XMF fixed [base]                 mF1=0.9337 MCC=0.9647 FPR=0.0018 FNR=0.0095
+r2f1 Expert B only [base]             mF1=0.9131 MCC=0.9647 FPR=0.0006 FNR=0.0082
+r2f1 XGBoost + temporal [base]        mF1=0.9118 MCC=0.9649 FPR=0.0003 FNR=0.0098
+r2f1 XMF fixed [nan]                  mF1=0.9335 MCC=0.9645 FPR=0.0018 FNR=0.0098
+r2f1 XMF fixed [stride]               mF1=0.9349 MCC=0.9638 FPR=0.0009 FNR=0.0110
+r2f1 Expert B only [stride]           mF1=0.8822 MCC=0.9620 FPR=0.0018 FNR=0.0073
+r2f1 XGBoost + temporal [stride]      mF1=0.8757 MCC=0.9587 FPR=0.0018 FNR=0.0091
+r2f1 XMF fixed [stride_nan]           mF1=0.9354 MCC=0.9638 FPR=0.0009 FNR=0.0114
+r2f1 Expert A only                    mF1=0.9201 MCC=0.9477 FPR=0.0108 FNR=0.0215
+r2f1 XGBoost                          mF1=0.9299 MCC=0.9510 FPR=0.0048 FNR=0.0246
+r2f1 done in 286 s
+r2f2 XMF fixed [base]                 mF1=0.8256 MCC=0.9492 FPR=0.0047 FNR=0.0104
+r2f2 Expert B only [base]             mF1=0.8000 MCC=0.9326 FPR=0.0119 FNR=0.0182
+r2f2 XGBoost + temporal [base]        mF1=0.7272 MCC=0.9091 FPR=0.0072 FNR=0.0363
+r2f2 XMF fixed [nan]                  mF1=0.8268 MCC=0.9501 FPR=0.0047 FNR=0.0095
+r2f2 XMF fixed [stride]               mF1=0.8242 MCC=0.9489 FPR=0.0042 FNR=0.0122
+r2f2 Expert B only [stride]           mF1=0.7385 MCC=0.9148 FPR=0.0081 FNR=0.0220
+r2f2 XGBoost + temporal [stride]      mF1=0.7171 MCC=0.9095 FPR=0.0059 FNR=0.0494
+r2f2 XMF fixed [stride_nan]           mF1=0.8236 MCC=0.9489 FPR=0.0047 FNR=0.0122
+r2f2 Expert A only                    mF1=0.8211 MCC=0.9392 FPR=0.0144 FNR=0.0143
+r2f2 XGBoost                          mF1=0.7421 MCC=0.9076 FPR=0.0076 FNR=0.0568
+r2f2 done in 276 s
+r2f3 XMF fixed [base]                 mF1=0.8679 MCC=0.9496 FPR=0.0004 FNR=0.0277
+r2f3 Expert B only [base]             mF1=0.8531 MCC=0.9496 FPR=0.0004 FNR=0.0249
+r2f3 XGBoost + temporal [base]        mF1=0.8016 MCC=0.9365 FPR=0.0004 FNR=0.0320
+r2f3 XMF fixed [nan]                  mF1=0.8685 MCC=0.9506 FPR=0.0009 FNR=0.0268
+r2f3 XMF fixed [stride]               mF1=0.8748 MCC=0.9523 FPR=0.0009 FNR=0.0286
+r2f3 Expert B only [stride]           mF1=0.8439 MCC=0.9487 FPR=0.0013 FNR=0.0277
+r2f3 XGBoost + temporal [stride]      mF1=0.8170 MCC=0.9406 FPR=0.0009 FNR=0.0305
+r2f3 XMF fixed [stride_nan]           mF1=0.8739 MCC=0.9518 FPR=0.0009 FNR=0.0286
+r2f3 Expert A only                    mF1=0.8561 MCC=0.9367 FPR=0.0061 FNR=0.0329
+r2f3 XGBoost                          mF1=0.8296 MCC=0.9255 FPR=0.0013 FNR=0.0400
+r2f3 done in 261 s
+r2f4 XMF fixed [base]                 mF1=0.8784 MCC=0.9448 FPR=0.0035 FNR=0.0090
+r2f4 Expert B only [base]             mF1=0.8801 MCC=0.9463 FPR=0.0048 FNR=0.0057
+r2f4 XGBoost + temporal [base]        mF1=0.8999 MCC=0.9475 FPR=0.0035 FNR=0.0093
+r2f4 XMF fixed [nan]                  mF1=0.8791 MCC=0.9448 FPR=0.0044 FNR=0.0093
+r2f4 XMF fixed [stride]               mF1=0.9027 MCC=0.9504 FPR=0.0061 FNR=0.0075
+r2f4 Expert B only [stride]           mF1=0.9315 MCC=0.9575 FPR=0.0057 FNR=0.0039
+r2f4 XGBoost + temporal [stride]      mF1=0.9224 MCC=0.9548 FPR=0.0026 FNR=0.0048
+r2f4 XMF fixed [stride_nan]           mF1=0.9104 MCC=0.9518 FPR=0.0066 FNR=0.0069
+r2f4 Expert A only                    mF1=0.8690 MCC=0.9305 FPR=0.0140 FNR=0.0173
+r2f4 XGBoost                          mF1=0.8660 MCC=0.9237 FPR=0.0079 FNR=0.0218
+r2f4 done in 271 s
+DONE

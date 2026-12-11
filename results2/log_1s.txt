@@ -1,0 +1,47 @@
+rows=227191 classes=['benign', 'bruteforce', 'ddos', 'dos', 'malware', 'mitm', 'recon', 'web'] segments=1383 features=284
+
+=== r0f0 train=174771 (purged 304) test=52116
+XMF (fixed config)                 mF1=0.8358 MCC=0.8566 FPR=0.0138 FNR=0.1497 t=123s
+XMF network only                   mF1=0.8228 MCC=0.8507 FPR=0.0130 FNR=0.1458 t=120s
+XMF without temporal expert        mF1=0.7891 MCC=0.8267 FPR=0.0156 FNR=0.1903 t=26s
+Early-fusion LightGBM (default)    mF1=0.7981 MCC=0.8302 FPR=0.0124 FNR=0.1909 t=20s
+XGBoost                            mF1=0.7931 MCC=0.8365 FPR=0.0024 FNR=0.1984 t=35s
+XGBoost + temporal context         mF1=0.7968 MCC=0.8555 FPR=0.0056 FNR=0.1498 t=149s
+RF                                 mF1=0.7752 MCC=0.8121 FPR=0.0110 FNR=0.2145 t=19s
+
+=== r0f1 train=175552 (purged 380) test=51259
+XMF (fixed config)                 mF1=0.8085 MCC=0.8849 FPR=0.0160 FNR=0.0971 t=122s
+XMF network only                   mF1=0.7998 MCC=0.8766 FPR=0.0165 FNR=0.1006 t=117s
+XMF without temporal expert        mF1=0.7818 MCC=0.8546 FPR=0.0177 FNR=0.1389 t=26s
+Early-fusion LightGBM (default)    mF1=0.7916 MCC=0.8564 FPR=0.0161 FNR=0.1383 t=20s
+XGBoost                            mF1=0.7929 MCC=0.8679 FPR=0.0021 FNR=0.1490 t=33s
+XGBoost + temporal context         mF1=0.8416 MCC=0.8967 FPR=0.0045 FNR=0.0982 t=148s
+RF                                 mF1=0.7743 MCC=0.8401 FPR=0.0140 FNR=0.1635 t=17s
+
+=== r0f2 train=185099 (purged 228) test=41864
+XMF (fixed config)                 mF1=0.7964 MCC=0.8825 FPR=0.0237 FNR=0.0625 t=127s
+XMF network only                   mF1=0.7869 MCC=0.8770 FPR=0.0251 FNR=0.0660 t=121s
+XMF without temporal expert        mF1=0.8138 MCC=0.8726 FPR=0.0214 FNR=0.0796 t=27s
+Early-fusion LightGBM (default)    mF1=0.8183 MCC=0.8754 FPR=0.0169 FNR=0.0918 t=21s
+XGBoost                            mF1=0.8117 MCC=0.8797 FPR=0.0023 FNR=0.1225 t=33s
+XGBoost + temporal context         mF1=0.7985 MCC=0.8921 FPR=0.0042 FNR=0.0922 t=148s
+RF                                 mF1=0.8126 MCC=0.8666 FPR=0.0141 FNR=0.1175 t=18s
+
+=== r0f3 train=185598 (purged 304) test=41289
+XMF (fixed config)                 mF1=0.9236 MCC=0.9124 FPR=0.0131 FNR=0.0816 t=127s
+XMF network only                   mF1=0.9095 MCC=0.9017 FPR=0.0146 FNR=0.0858 t=120s
+XMF without temporal expert        mF1=0.9062 MCC=0.8872 FPR=0.0140 FNR=0.1189 t=26s
+Early-fusion LightGBM (default)    mF1=0.9117 MCC=0.8893 FPR=0.0128 FNR=0.1181 t=20s
+XGBoost                            mF1=0.9098 MCC=0.8902 FPR=0.0012 FNR=0.1285 t=32s
+XGBoost + temporal context         mF1=0.9278 MCC=0.9153 FPR=0.0021 FNR=0.0872 t=149s
+RF                                 mF1=0.9049 MCC=0.8815 FPR=0.0121 FNR=0.1298 t=18s
+
+=== r0f4 train=186224 (purged 304) test=40663
+XMF (fixed config)                 mF1=0.8145 MCC=0.8941 FPR=0.0151 FNR=0.0857 t=126s
+XMF network only                   mF1=0.8096 MCC=0.8877 FPR=0.0156 FNR=0.0893 t=122s
+XMF without temporal expert        mF1=0.7833 MCC=0.8681 FPR=0.0176 FNR=0.1242 t=27s
+Early-fusion LightGBM (default)    mF1=0.7747 MCC=0.8651 FPR=0.0169 FNR=0.1261 t=21s
+XGBoost                            mF1=0.7787 MCC=0.8730 FPR=0.0014 FNR=0.1343 t=33s
+XGBoost + temporal context         mF1=0.7894 MCC=0.8951 FPR=0.0045 FNR=0.0890 t=162s
+RF                                 mF1=0.7540 MCC=0.8564 FPR=0.0121 FNR=0.1419 t=18s
+DONE

@@ -1,0 +1,40 @@
+rows=227191 net=64 sen=7 temporal=213 classes=['benign', 'bruteforce', 'ddos', 'dos', 'malware', 'mitm', 'recon', 'web']
+
+=== fold 0 train=154334 val=20741 test=52116 test classes=[34200, 301, 3623, 3684, 1734, 1622, 6743, 209]
+RW1-DT                                       acc=0.8979 mF1=0.7344 MCC=0.8047 FPR=0.0153 FNR=0.1945 t=3s 0.1us 1069KB
+RW1-RF                                       acc=0.9044 mF1=0.7792 MCC=0.8174 FPR=0.0101 FNR=0.2026 t=24s 26.8us 197341KB
+RW1-XGBoost                                  acc=0.9132 mF1=0.7850 MCC=0.8353 FPR=0.0021 FNR=0.1978 t=40s 20.5us 8629KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9067 mF1=0.7768 MCC=0.8226 FPR=0.0022 FNR=0.2228 t=84s 407.6us 182685KB
+XMF (proposed)                               acc=0.9241 mF1=0.8291 MCC=0.8564 FPR=0.0135 FNR=0.1471 t=161s 135.4us 8452KB
+Ablation: early fusion N+S, default GBM      acc=0.9113 mF1=0.7978 MCC=0.8315 FPR=0.0128 FNR=0.1890 t=24s 90.8us 8261KB
+Ablation: network only                       acc=0.9217 mF1=0.8286 MCC=0.8518 FPR=0.0135 FNR=0.1450 t=153s 135.2us 8440KB
+Ablation: w/o temporal expert                acc=0.9090 mF1=0.7897 MCC=0.8271 FPR=0.0156 FNR=0.1904 t=33s 64.0us 4203KB
+SHAP: {'Network (current window)': np.float64(0.536), 'Sensor (current window)': np.float64(0.035), 'Network (temporal)': np.float64(0.405), 'Sensor (temporal)': np.float64(0.024)}
+
+=== fold 1 train=144447 val=31485 test=51259 test classes=[33668, 301, 3623, 3684, 1392, 1622, 6752, 217]
+RW1-DT                                       acc=0.9050 mF1=0.7675 MCC=0.8194 FPR=0.0272 FNR=0.1446 t=3s 0.1us 1171KB
+RW1-RF                                       acc=0.9194 mF1=0.7849 MCC=0.8471 FPR=0.0136 FNR=0.1482 t=23s 21.4us 215696KB
+RW1-XGBoost                                  acc=0.9294 mF1=0.7896 MCC=0.8666 FPR=0.0023 FNR=0.1487 t=41s 23.5us 8772KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9267 mF1=0.7992 MCC=0.8614 FPR=0.0025 FNR=0.1597 t=82s 388.8us 193941KB
+XMF (proposed)                               acc=0.9392 mF1=0.8101 MCC=0.8858 FPR=0.0158 FNR=0.0966 t=162s 133.4us 8451KB
+Ablation: early fusion N+S, default GBM      acc=0.9240 mF1=0.7931 MCC=0.8564 FPR=0.0165 FNR=0.1380 t=27s 93.5us 8256KB
+Ablation: network only                       acc=0.9345 mF1=0.8005 MCC=0.8768 FPR=0.0165 FNR=0.1002 t=152s 121.5us 8441KB
+Ablation: w/o temporal expert                acc=0.9226 mF1=0.7790 MCC=0.8538 FPR=0.0180 FNR=0.1390 t=33s 64.1us 4201KB
+SHAP: {'Network (current window)': np.float64(0.532), 'Sensor (current window)': np.float64(0.033), 'Network (temporal)': np.float64(0.413), 'Sensor (temporal)': np.float64(0.023)}
+
+=== fold 2 train=153846 val=31481 test=41864 test classes=[23332, 422, 3563, 3684, 1530, 1623, 6714, 996]
+RW1-DT                                       acc=0.9062 mF1=0.7638 MCC=0.8523 FPR=0.0192 FNR=0.0984 t=3s 0.1us 1289KB
+RW1-RF                                       acc=0.9158 mF1=0.7934 MCC=0.8672 FPR=0.0121 FNR=0.1264 t=24s 21.6us 232848KB
+RW1-XGBoost                                  acc=0.9209 mF1=0.7957 MCC=0.8756 FPR=0.0023 FNR=0.1239 t=41s 20.5us 8908KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9152 mF1=0.7810 MCC=0.8663 FPR=0.0023 FNR=0.1300 t=82s 407.4us 204794KB
+XMF (proposed)                               acc=0.9251 mF1=0.7974 MCC=0.8832 FPR=0.0236 FNR=0.0621 t=160s 134.3us 8454KB
+Ablation: early fusion N+S, default GBM      acc=0.9171 mF1=0.8010 MCC=0.8696 FPR=0.0186 FNR=0.1020 t=25s 80.1us 8257KB
+Ablation: network only                       acc=0.9208 mF1=0.7870 MCC=0.8762 FPR=0.0248 FNR=0.0692 t=142s 132.2us 8442KB
+Ablation: w/o temporal expert                acc=0.9193 mF1=0.8147 MCC=0.8736 FPR=0.0206 FNR=0.0806 t=32s 65.8us 4203KB
+SHAP: {'Network (current window)': np.float64(0.532), 'Sensor (current window)': np.float64(0.038), 'Network (temporal)': np.float64(0.407), 'Sensor (temporal)': np.float64(0.022)}
+
+=== fold 3 train=155011 val=30891 test=41289 test classes=[22800, 422, 3623, 3684, 1405, 1622, 6743, 990]
+RW1-DT                                       acc=0.9153 mF1=0.8947 MCC=0.8681 FPR=0.0178 FNR=0.1244 t=3s 0.1us 1208KB
+RW1-RF                                       acc=0.9255 mF1=0.9084 MCC=0.8846 FPR=0.0112 FNR=0.1249 t=22s 21.4us 222214KB
+RW1-XGBoost                                  acc=0.9284 mF1=0.9081 MCC=0.8896 FPR=0.0014 FNR=0.1283 t=37s 17.9us 8983KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9246 mF1=0.9048 MCC=0.8837 FPR=0.0014 FNR=0.1389 t=74s 372.5us 198194KB

@@ -1,0 +1,24 @@
+rows=227191 net=64 sen=7 temporal=213 classes=['benign', 'bruteforce', 'ddos', 'dos', 'malware', 'mitm', 'recon', 'web']
+
+=== fold 3 train=155011 val=30891 test=41289 test classes=[22800, 422, 3623, 3684, 1405, 1622, 6743, 990]
+RW1-DT                                       acc=0.9153 mF1=0.8947 MCC=0.8681 FPR=0.0178 FNR=0.1244 t=3s 0.1us 1208KB
+RW1-RF                                       acc=0.9255 mF1=0.9084 MCC=0.8846 FPR=0.0112 FNR=0.1249 t=24s 21.2us 222214KB
+RW1-XGBoost                                  acc=0.9284 mF1=0.9081 MCC=0.8896 FPR=0.0014 FNR=0.1283 t=41s 16.7us 8983KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9246 mF1=0.9048 MCC=0.8837 FPR=0.0014 FNR=0.1389 t=82s 440.6us 198194KB
+XMF (proposed)                               acc=0.9433 mF1=0.9234 MCC=0.9121 FPR=0.0139 FNR=0.0809 t=150s 161.4us 8455KB
+Ablation: early fusion N+S, default GBM      acc=0.9294 mF1=0.9134 MCC=0.8906 FPR=0.0113 FNR=0.1186 t=25s 97.0us 8256KB
+Ablation: network only                       acc=0.9373 mF1=0.9120 MCC=0.9026 FPR=0.0143 FNR=0.0862 t=143s 161.2us 8444KB
+Ablation: w/o temporal expert                acc=0.9269 mF1=0.9066 MCC=0.8866 FPR=0.0150 FNR=0.1188 t=32s 67.5us 4203KB
+SHAP: {'Network (current window)': np.float64(0.536), 'Sensor (current window)': np.float64(0.034), 'Network (temporal)': np.float64(0.407), 'Sensor (temporal)': np.float64(0.023)}
+
+=== fold 4 train=155586 val=30942 test=40663 test classes=[22800, 422, 3624, 3684, 1480, 1573, 6696, 384]
+RW1-DT                                       acc=0.9042 mF1=0.7474 MCC=0.8475 FPR=0.0167 FNR=0.1340 t=3s 0.1us 1235KB
+RW1-RF                                       acc=0.9123 mF1=0.7541 MCC=0.8605 FPR=0.0102 FNR=0.1340 t=23s 21.4us 223983KB
+RW1-XGBoost                                  acc=0.9194 mF1=0.7769 MCC=0.8726 FPR=0.0015 FNR=0.1344 t=51s 16.8us 8674KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9142 mF1=0.7682 MCC=0.8643 FPR=0.0018 FNR=0.1491 t=81s 371.2us 199519KB
+XMF (proposed)                               acc=0.9331 mF1=0.8152 MCC=0.8940 FPR=0.0154 FNR=0.0861 t=150s 147.5us 8455KB
+Ablation: early fusion N+S, default GBM      acc=0.9143 mF1=0.7704 MCC=0.8639 FPR=0.0166 FNR=0.1258 t=25s 97.5us 8270KB
+Ablation: network only                       acc=0.9291 mF1=0.8091 MCC=0.8877 FPR=0.0159 FNR=0.0893 t=144s 159.1us 8444KB
+Ablation: w/o temporal expert                acc=0.9165 mF1=0.7801 MCC=0.8676 FPR=0.0177 FNR=0.1242 t=33s 83.3us 4203KB
+SHAP: {'Network (current window)': np.float64(0.546), 'Sensor (current window)': np.float64(0.03), 'Network (temporal)': np.float64(0.406), 'Sensor (temporal)': np.float64(0.019)}
+DONE

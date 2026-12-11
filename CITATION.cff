@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you use this reproduction package, please cite it using the metadata below.
+title: 'Temporal Context and Sensor-Log Contributions to IIoT Attack Detection: A Capture-Grouped Evaluation
+  on DataSense — reproduction package'
+type: software
+authors:
+- given-names: Mohammad
+  family-names: Alkhazaleh
+  affiliation: Isra University, Amman, Jordan
+  email: m.alkhazaleh@iu.edu.jo
+- given-names: Mahmoud
+  family-names: Baklizi
+  affiliation: University of Petra, Amman, Jordan
+- given-names: Musab
+  family-names: Alzghoul
+  affiliation: Isra University, Amman, Jordan
+- given-names: Loui
+  family-names: Al Sardy
+  affiliation: Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Erlangen, Germany
+license: MIT
+keywords:
+- Industrial Internet of Things
+- intrusion detection
+- DataSense
+- temporal context
+- capture-grouped cross-validation
+- XMF

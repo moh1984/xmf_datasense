@@ -1,0 +1,128 @@
+rows=30030 net=64 sen=7 temporal=213 classes=['benign', 'bruteforce', 'ddos', 'dos', 'malware', 'mitm', 'recon', 'web']
+
+=== fold 0 train=19625 val=3764 test=6641 test classes=[3420, 59, 638, 656, 331, 296, 1201, 40]
+RW1-DT                                       acc=0.9139 mF1=0.7468 MCC=0.8723 FPR=0.0231 FNR=0.0487 t=0s 0.1us 163KB
+RW1-RF                                       acc=0.9374 mF1=0.7843 MCC=0.9070 FPR=0.0091 FNR=0.0444 t=4s 26.7us 39205KB
+RW1-KNN                                      acc=0.8283 mF1=0.6208 MCC=0.7425 FPR=0.0447 FNR=0.1689 t=0s 58.4us 6670KB
+RW1-XGBoost                                  acc=0.9547 mF1=0.8187 MCC=0.9329 FPR=0.0076 FNR=0.0267 t=11s 16.1us 4902KB
+RW1-HybridML (RF+SVM+KNN -> LR)              acc=0.8910 mF1=0.7179 MCC=0.8412 FPR=0.0003 FNR=0.1810 t=36s 78.0us 26258KB
+RW1-CNN                                      acc=0.8232 mF1=0.6180 MCC=0.7383 FPR=0.0681 FNR=0.1577 t=28s 8.0us 155KB
+RW1-LSTM                                     acc=0.5334 mF1=0.1676 MCC=0.2070 FPR=0.0602 FNR=0.7445 t=21s 33.9us 69KB
+RW1-CNN-LSTM                                 acc=0.8089 mF1=0.5768 MCC=0.7177 FPR=0.0675 FNR=0.1472 t=30s 23.1us 100KB
+Stop training because you reached max_epochs = 30 with best_epoch = 29 and best_val_0_accuracy = 0.94527
+RW2-TabNet (SHAP top-40 + SMOTE)             acc=0.8566 mF1=0.6233 MCC=0.7874 FPR=0.0281 FNR=0.1118 t=98s 51.2us 5163KB
+RW3-CKAN-AFG                                 acc=0.8943 mF1=0.7153 MCC=0.8449 FPR=0.0155 FNR=0.0581 t=247s 212.0us 563KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9295 mF1=0.7966 MCC=0.8954 FPR=0.0082 FNR=0.0748 t=9s 78.5us 35571KB
+RW5-Late fusion (decision level)             acc=0.8428 mF1=0.6933 MCC=0.7663 FPR=0.0576 FNR=0.1711 t=3s 0.5us 37KB
+RW6-Cross-attention fusion                   acc=0.9008 mF1=0.7626 MCC=0.8534 FPR=0.0079 FNR=0.0860 t=46s 39.3us 70KB
+XMF (proposed)                               acc=0.9571 mF1=0.8070 MCC=0.9367 FPR=0.0038 FNR=0.0208 t=34s 159.3us 8403KB
+Ablation: early fusion N+S, default GBM      acc=0.9557 mF1=0.8216 MCC=0.9345 FPR=0.0105 FNR=0.0270 t=7s 96.5us 8110KB
+Ablation: network only                       acc=0.9548 mF1=0.8034 MCC=0.9334 FPR=0.0038 FNR=0.0205 t=32s 149.8us 8402KB
+Ablation: sensor only                        acc=0.2340 mF1=0.1951 MCC=0.2220 FPR=0.7561 FNR=0.0137 t=4s 86.1us 6533KB
+Ablation: w/o temporal expert                acc=0.9520 mF1=0.8105 MCC=0.9290 FPR=0.0135 FNR=0.0236 t=7s 75.0us 4179KB
+Ablation: w/o current-window expert          acc=0.9517 mF1=0.7941 MCC=0.9289 FPR=0.0041 FNR=0.0211 t=26s 75.3us 4226KB
+Ablation: w/o regularisation                 acc=0.9646 mF1=0.8240 MCC=0.9477 FPR=0.0020 FNR=0.0183 t=30s 199.9us 15232KB
+Ablation: w/o sensor value ranges (date-confound check) acc=0.9563 mF1=0.8055 MCC=0.9356 FPR=0.0038 FNR=0.0199 t=31s 137.5us 8401KB
+SHAP: {'Network (current window)': np.float64(0.613), 'Sensor (current window)': np.float64(0.009), 'Network (temporal)': np.float64(0.373), 'Sensor (temporal)': np.float64(0.004)}
+
+=== fold 1 train=19676 val=3840 test=6514 test classes=[3344, 59, 649, 656, 267, 296, 1201, 42]
+RW1-DT                                       acc=0.9341 mF1=0.7884 MCC=0.9030 FPR=0.0212 FNR=0.0274 t=0s 0.1us 163KB
+RW1-RF                                       acc=0.9547 mF1=0.8268 MCC=0.9330 FPR=0.0060 FNR=0.0300 t=4s 21.4us 39578KB
+RW1-KNN                                      acc=0.8781 mF1=0.7489 MCC=0.8197 FPR=0.0502 FNR=0.0691 t=0s 56.6us 6706KB
+RW1-XGBoost                                  acc=0.9599 mF1=0.8637 MCC=0.9408 FPR=0.0045 FNR=0.0230 t=10s 18.0us 5040KB
+RW1-HybridML (RF+SVM+KNN -> LR)              acc=0.9248 mF1=0.8119 MCC=0.8892 FPR=0.0009 FNR=0.0953 t=32s 76.9us 26585KB
+RW1-CNN                                      acc=0.8775 mF1=0.7465 MCC=0.8180 FPR=0.0413 FNR=0.1054 t=10s 8.8us 155KB
+RW1-LSTM                                     acc=0.4965 mF1=0.1823 MCC=0.2747 FPR=0.2234 FNR=0.3360 t=18s 25.3us 69KB
+RW1-CNN-LSTM                                 acc=0.8721 mF1=0.7159 MCC=0.8103 FPR=0.0520 FNR=0.1009 t=29s 18.5us 100KB
+
+Early stopping occurred at epoch 29 with best_epoch = 21 and best_val_0_accuracy = 0.91719
+RW2-TabNet (SHAP top-40 + SMOTE)             acc=0.8709 mF1=0.7029 MCC=0.8080 FPR=0.0317 FNR=0.0817 t=98s 49.9us 5163KB
+RW3-CKAN-AFG                                 acc=0.8517 mF1=0.7137 MCC=0.7818 FPR=0.0532 FNR=0.1189 t=78s 212.3us 563KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9506 mF1=0.8217 MCC=0.9267 FPR=0.0048 FNR=0.0366 t=10s 78.0us 35704KB
+RW5-Late fusion (decision level)             acc=0.9013 mF1=0.7872 MCC=0.8540 FPR=0.0469 FNR=0.0666 t=3s 0.4us 37KB
+RW6-Cross-attention fusion                   acc=0.9364 mF1=0.8534 MCC=0.9060 FPR=0.0090 FNR=0.0334 t=46s 43.7us 70KB
+XMF (proposed)                               acc=0.9727 mF1=0.8499 MCC=0.9598 FPR=0.0015 FNR=0.0085 t=34s 159.1us 8413KB
+Ablation: early fusion N+S, default GBM      acc=0.9579 mF1=0.8291 MCC=0.9379 FPR=0.0069 FNR=0.0246 t=7s 104.9us 8323KB
+Ablation: network only                       acc=0.9722 mF1=0.8376 MCC=0.9591 FPR=0.0015 FNR=0.0082 t=31s 152.2us 8404KB
+Ablation: sensor only                        acc=0.2409 mF1=0.1833 MCC=0.2220 FPR=0.7327 FNR=0.0334 t=4s 86.1us 6530KB
+Ablation: w/o temporal expert                acc=0.9612 mF1=0.8286 MCC=0.9428 FPR=0.0096 FNR=0.0202 t=7s 75.8us 4184KB
+Ablation: w/o current-window expert          acc=0.9734 mF1=0.8533 MCC=0.9610 FPR=0.0006 FNR=0.0073 t=26s 74.5us 4230KB
+Ablation: w/o regularisation                 acc=0.9705 mF1=0.8476 MCC=0.9566 FPR=0.0006 FNR=0.0091 t=29s 218.0us 15512KB
+Ablation: w/o sensor value ranges (date-confound check) acc=0.9731 mF1=0.8478 MCC=0.9605 FPR=0.0018 FNR=0.0079 t=32s 157.2us 8409KB
+SHAP: {'Network (current window)': np.float64(0.603), 'Sensor (current window)': np.float64(0.012), 'Network (temporal)': np.float64(0.379), 'Sensor (temporal)': np.float64(0.006)}
+
+=== fold 2 train=20548 val=3766 test=5716 test classes=[2356, 82, 649, 656, 293, 287, 1195, 198]
+RW1-DT                                       acc=0.9353 mF1=0.8176 MCC=0.9141 FPR=0.0204 FNR=0.0110 t=0s 0.1us 174KB
+RW1-RF                                       acc=0.9612 mF1=0.8723 MCC=0.9484 FPR=0.0085 FNR=0.0140 t=4s 21.5us 42853KB
+RW1-KNN                                      acc=0.8593 mF1=0.6332 MCC=0.8112 FPR=0.0424 FNR=0.0833 t=0s 60.7us 6934KB
+RW1-XGBoost                                  acc=0.9475 mF1=0.8538 MCC=0.9302 FPR=0.0072 FNR=0.0390 t=11s 20.0us 5126KB
+RW1-HybridML (RF+SVM+KNN -> LR)              acc=0.9138 mF1=0.7309 MCC=0.8864 FPR=0.0008 FNR=0.1167 t=41s 76.5us 28403KB
+RW1-CNN                                      acc=0.8823 mF1=0.7290 MCC=0.8422 FPR=0.0403 FNR=0.0860 t=19s 10.3us 155KB
+RW1-LSTM                                     acc=0.4122 mF1=0.0730 MCC=0.0000 FPR=0.0000 FNR=1.0000 t=11s 25.8us 69KB
+RW1-CNN-LSTM                                 acc=0.7495 mF1=0.4818 MCC=0.6714 FPR=0.0671 FNR=0.0679 t=16s 19.0us 100KB
+Stop training because you reached max_epochs = 30 with best_epoch = 24 and best_val_0_accuracy = 0.94477
+RW2-TabNet (SHAP top-40 + SMOTE)             acc=0.9150 mF1=0.7627 MCC=0.8875 FPR=0.0208 FNR=0.0131 t=107s 53.1us 5163KB
+RW3-CKAN-AFG                                 acc=0.9290 mF1=0.7789 MCC=0.9057 FPR=0.0115 FNR=0.0238 t=233s 200.4us 563KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9253 mF1=0.7552 MCC=0.9005 FPR=0.0051 FNR=0.0583 t=9s 77.7us 38480KB
+RW5-Late fusion (decision level)             acc=0.8893 mF1=0.7614 MCC=0.8530 FPR=0.0628 FNR=0.0432 t=3s 0.5us 37KB
+RW6-Cross-attention fusion                   acc=0.8817 mF1=0.6788 MCC=0.8416 FPR=0.0153 FNR=0.1086 t=36s 36.5us 70KB
+XMF (proposed)                               acc=0.9697 mF1=0.9019 MCC=0.9599 FPR=0.0068 FNR=0.0051 t=33s 140.2us 8413KB
+Ablation: early fusion N+S, default GBM      acc=0.9508 mF1=0.8533 MCC=0.9348 FPR=0.0127 FNR=0.0092 t=7s 108.5us 8273KB
+Ablation: network only                       acc=0.9692 mF1=0.8988 MCC=0.9592 FPR=0.0064 FNR=0.0060 t=31s 142.7us 8404KB
+Ablation: sensor only                        acc=0.2530 mF1=0.1832 MCC=0.2182 FPR=0.7436 FNR=0.0467 t=4s 80.3us 5959KB
+Ablation: w/o temporal expert                acc=0.9624 mF1=0.8920 MCC=0.9502 FPR=0.0153 FNR=0.0074 t=7s 74.0us 4186KB
+Ablation: w/o current-window expert          acc=0.9668 mF1=0.8983 MCC=0.9559 FPR=0.0110 FNR=0.0083 t=27s 78.1us 4229KB
+Ablation: w/o regularisation                 acc=0.9451 mF1=0.8055 MCC=0.9277 FPR=0.0034 FNR=0.0042 t=30s 193.6us 15579KB
+Ablation: w/o sensor value ranges (date-confound check) acc=0.9694 mF1=0.9042 MCC=0.9594 FPR=0.0072 FNR=0.0063 t=32s 151.6us 8407KB
+SHAP: {'Network (current window)': np.float64(0.609), 'Sensor (current window)': np.float64(0.013), 'Network (temporal)': np.float64(0.374), 'Sensor (temporal)': np.float64(0.004)}
+
+=== fold 3 train=20747 val=3755 test=5528 test classes=[2280, 82, 649, 656, 285, 296, 1205, 75]
+RW1-DT                                       acc=0.9396 mF1=0.8764 MCC=0.9191 FPR=0.0197 FNR=0.0422 t=0s 0.1us 167KB
+RW1-RF                                       acc=0.9544 mF1=0.8658 MCC=0.9391 FPR=0.0044 FNR=0.0409 t=4s 21.3us 39959KB
+RW1-KNN                                      acc=0.8810 mF1=0.7668 MCC=0.8400 FPR=0.0364 FNR=0.0813 t=0s 59.9us 6988KB
+RW1-XGBoost                                  acc=0.9522 mF1=0.8398 MCC=0.9362 FPR=0.0048 FNR=0.0394 t=9s 16.0us 4878KB
+RW1-HybridML (RF+SVM+KNN -> LR)              acc=0.9141 mF1=0.8387 MCC=0.8869 FPR=0.0004 FNR=0.1111 t=32s 75.4us 26953KB
+RW1-CNN                                      acc=0.8730 mF1=0.7253 MCC=0.8298 FPR=0.0377 FNR=0.1044 t=18s 7.6us 155KB
+RW1-LSTM                                     acc=0.6416 mF1=0.3546 MCC=0.5134 FPR=0.0614 FNR=0.2087 t=36s 26.3us 69KB
+RW1-CNN-LSTM                                 acc=0.8622 mF1=0.7288 MCC=0.8158 FPR=0.0596 FNR=0.0964 t=31s 18.8us 100KB
+Stop training because you reached max_epochs = 30 with best_epoch = 29 and best_val_0_accuracy = 0.92437
+RW2-TabNet (SHAP top-40 + SMOTE)             acc=0.8956 mF1=0.7668 MCC=0.8599 FPR=0.0110 FNR=0.0539 t=106s 51.7us 5163KB
+RW3-CKAN-AFG                                 acc=0.9237 mF1=0.8066 MCC=0.8982 FPR=0.0184 FNR=0.0391 t=249s 209.4us 563KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9372 mF1=0.8250 MCC=0.9160 FPR=0.0039 FNR=0.0523 t=9s 77.5us 33630KB
+RW5-Late fusion (decision level)             acc=0.8884 mF1=0.7741 MCC=0.8505 FPR=0.0456 FNR=0.0890 t=2s 0.4us 37KB
+RW6-Cross-attention fusion                   acc=0.9146 mF1=0.8054 MCC=0.8857 FPR=0.0035 FNR=0.0597 t=46s 35.1us 70KB
+XMF (proposed)                               acc=0.9635 mF1=0.8644 MCC=0.9512 FPR=0.0013 FNR=0.0283 t=34s 152.9us 7831KB
+Ablation: early fusion N+S, default GBM      acc=0.9531 mF1=0.8331 MCC=0.9374 FPR=0.0035 FNR=0.0376 t=7s 101.4us 8007KB
+Ablation: network only                       acc=0.9622 mF1=0.8601 MCC=0.9495 FPR=0.0013 FNR=0.0286 t=31s 148.4us 7825KB
+Ablation: sensor only                        acc=0.2404 mF1=0.1893 MCC=0.2278 FPR=0.7303 FNR=0.0296 t=4s 95.7us 6534KB
+Ablation: w/o temporal expert                acc=0.9535 mF1=0.8401 MCC=0.9379 FPR=0.0053 FNR=0.0348 t=7s 81.2us 3908KB
+Ablation: w/o current-window expert          acc=0.9629 mF1=0.8522 MCC=0.9505 FPR=0.0013 FNR=0.0262 t=27s 73.5us 3924KB
+Ablation: w/o regularisation                 acc=0.9615 mF1=0.8380 MCC=0.9485 FPR=0.0013 FNR=0.0289 t=31s 186.4us 14876KB
+Ablation: w/o sensor value ranges (date-confound check) acc=0.9635 mF1=0.8635 MCC=0.9512 FPR=0.0018 FNR=0.0286 t=32s 146.9us 7834KB
+SHAP: {'Network (current window)': np.float64(0.607), 'Sensor (current window)': np.float64(0.012), 'Network (temporal)': np.float64(0.375), 'Sensor (temporal)': np.float64(0.006)}
+
+=== fold 4 train=20647 val=3752 test=5631 test classes=[2280, 82, 649, 656, 268, 296, 1203, 197]
+RW1-DT                                       acc=0.9380 mF1=0.8933 MCC=0.9180 FPR=0.0206 FNR=0.0275 t=0s 0.1us 158KB
+RW1-RF                                       acc=0.9496 mF1=0.9108 MCC=0.9333 FPR=0.0048 FNR=0.0337 t=4s 21.5us 39539KB
+RW1-KNN                                      acc=0.8682 mF1=0.7693 MCC=0.8252 FPR=0.0430 FNR=0.0976 t=0s 63.0us 6958KB
+RW1-XGBoost                                  acc=0.9615 mF1=0.9294 MCC=0.9491 FPR=0.0057 FNR=0.0245 t=10s 16.7us 5015KB
+RW1-HybridML (RF+SVM+KNN -> LR)              acc=0.9185 mF1=0.8604 MCC=0.8938 FPR=0.0004 FNR=0.0979 t=34s 73.4us 26726KB
+RW1-CNN                                      acc=0.8617 mF1=0.7687 MCC=0.8173 FPR=0.0579 FNR=0.1065 t=17s 8.0us 155KB
+RW1-LSTM                                     acc=0.5539 mF1=0.2866 MCC=0.4325 FPR=0.1088 FNR=0.1253 t=22s 25.0us 69KB
+RW1-CNN-LSTM                                 acc=0.8668 mF1=0.7771 MCC=0.8237 FPR=0.0421 FNR=0.1080 t=30s 18.5us 100KB
+Stop training because you reached max_epochs = 30 with best_epoch = 27 and best_val_0_accuracy = 0.94936
+RW2-TabNet (SHAP top-40 + SMOTE)             acc=0.9101 mF1=0.8494 MCC=0.8814 FPR=0.0096 FNR=0.0567 t=101s 52.6us 5163KB
+RW3-CKAN-AFG                                 acc=0.9116 mF1=0.8289 MCC=0.8837 FPR=0.0092 FNR=0.0606 t=133s 202.4us 563KB
+RW4-DeepSense-style (rules + weighted ensemble) acc=0.9405 mF1=0.9012 MCC=0.9216 FPR=0.0039 FNR=0.0600 t=9s 76.1us 36054KB
+RW5-Late fusion (decision level)             acc=0.8927 mF1=0.8375 MCC=0.8578 FPR=0.0478 FNR=0.0859 t=3s 0.4us 37KB
+RW6-Cross-attention fusion                   acc=0.8281 mF1=0.7299 MCC=0.7728 FPR=0.0807 FNR=0.0877 t=10s 34.9us 70KB
+XMF (proposed)                               acc=0.9719 mF1=0.9348 MCC=0.9629 FPR=0.0026 FNR=0.0107 t=32s 160.4us 8414KB
+Ablation: early fusion N+S, default GBM      acc=0.9577 mF1=0.9213 MCC=0.9441 FPR=0.0088 FNR=0.0230 t=6s 106.9us 8274KB
+Ablation: network only                       acc=0.9711 mF1=0.9332 MCC=0.9618 FPR=0.0026 FNR=0.0104 t=29s 148.4us 8406KB
+Ablation: sensor only                        acc=0.2518 mF1=0.2159 MCC=0.2403 FPR=0.7469 FNR=0.0266 t=4s 84.8us 6535KB
+Ablation: w/o temporal expert                acc=0.9606 mF1=0.9246 MCC=0.9479 FPR=0.0118 FNR=0.0197 t=7s 84.9us 4185KB
+Ablation: w/o current-window expert          acc=0.9689 mF1=0.9201 MCC=0.9590 FPR=0.0035 FNR=0.0090 t=26s 78.5us 4230KB
+Ablation: w/o regularisation                 acc=0.9737 mF1=0.9369 MCC=0.9653 FPR=0.0004 FNR=0.0095 t=28s 193.4us 15370KB
+Ablation: w/o sensor value ranges (date-confound check) acc=0.9718 mF1=0.9354 MCC=0.9627 FPR=0.0026 FNR=0.0110 t=31s 146.0us 8409KB
+SHAP: {'Network (current window)': np.float64(0.607), 'Sensor (current window)': np.float64(0.013), 'Network (temporal)': np.float64(0.374), 'Sensor (temporal)': np.float64(0.006)}
+DONE
